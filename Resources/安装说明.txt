@@ -1,0 +1,18 @@
+==========================================
+  🔑 Claude Code API Key 工具 - 安装说明
+==========================================
+
+第 1 步：
+  将 ClaudeCodeAPIKeyTool.app 拖到旁边的 Applications 文件夹
+
+第 2 步：
+  打开「终端」（在 启动台 → 其他 里面），粘贴下面这行命令，然后按回车：
+
+    sudo xattr -cr /Applications/ClaudeCodeAPIKeyTool.app
+
+  （会要求输入电脑开机密码，输入时屏幕上不会显示字符，输完直接按回车）
+
+第 3步：
+  从 Launchpad 或 Applications 文件夹打开 ClaudeCodeAPIKeyTool 即可使用！
+
+==========================================
