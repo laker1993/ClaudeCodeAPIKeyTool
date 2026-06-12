@@ -29,7 +29,14 @@
 
 ## 🚀 快速开始
 
-### 方式一：直接编译运行
+### 方式一：下载 DMG（推荐）
+
+1. 前往 [Releases](https://github.com/laker1993/ClaudeCodeAPIKeyTool/releases) 页面下载 `ClaudeCodeAPIKeyTool.dmg`
+2. 双击打开 DMG
+3. **右键点击应用 → 选择「打开」**（首次需要这样操作）
+4. 在弹出的对话框中点击「打开」
+
+### 方式二：直接编译运行
 
 ```bash
 # 1. 进入项目目录
@@ -44,10 +51,6 @@ chmod +x build.sh
 # 4. 运行
 open build/ClaudeCodeAPIKeyTool.app
 ```
-
-### 方式二：DMG 安装（推荐分发给他人）
-
-编译时选择创建 DMG，然后双击 `.dmg` 文件，将应用拖入 Applications 文件夹即可。
 
 ## 📖 使用说明
 
@@ -88,6 +91,24 @@ Claude Code 启动时会自动读取这些环境变量。
 
 1. 打开工具，点击 **🗑️ 清除配置** 按钮
 2. 或者手动编辑 `~/.zshrc`，删除 `Claude Code Key Tool` 相关的几行
+
+## ⚠️ 首次打开提示「无法验证开发者」
+
+macOS 会对未签名的应用显示安全警告，这是正常的。解决方法：
+
+**方式一（推荐）：右键打开**
+- 在 Finder 中找到应用，**右键点击 → 打开**
+- 在弹出的对话框中点击「打开」
+
+**方式二：系统设置**
+- 打开 系统设置 → 隐私与安全性
+- 往下滚动，找到被阻止的应用
+- 点击「仍要打开」
+
+**方式三：终端命令**
+```bash
+xattr -cr /Applications/ClaudeCodeAPIKeyTool.app
+```
 
 ## ❓ 常见问题
 

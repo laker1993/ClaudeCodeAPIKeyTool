@@ -32,9 +32,16 @@ swiftc \
     -framework Cocoa \
     -framework Foundation
 
-# 复制 Info.plist
-echo "📋 复制配置文件..."
+# 复制 Info.plist 和图标
+echo "📋 复制配置文件和图标..."
 cp Resources/Info.plist "${APP_BUNDLE}/Contents/"
+if [ -f "Resources/AppIcon.icns" ]; then
+    cp Resources/AppIcon.icns "${APP_BUNDLE}/Contents/Resources/"
+fi
+
+# 签名应用（ad-hoc 签名，解决 macOS Gatekeeper "已损坏"问题）
+echo "🔏 签名应用..."
+codesign --force --deep --sign - "${APP_BUNDLE}"
 
 echo ""
 echo "✅ 编译完成！"
